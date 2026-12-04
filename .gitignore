@@ -107,3 +107,8 @@ desktop.ini
 # ============================================
 confi/
 whatsapp-rag-bot-implementation.md
+.agents/
+.gravitas/
+.opencode/
+AGENTS.md
+opencode.json

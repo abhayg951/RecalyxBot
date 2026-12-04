@@ -102,7 +102,7 @@ Telegram message → Telegram servers ← (long polling) ← Your Python bot
 
 ### Phase 3 — Content Extraction
 
-- [ ] YouTube Shorts: download audio via yt-dlp
+- [x] YouTube Shorts: download audio via yt-dlp
 - [ ] Instagram Reels: download audio via yt-dlp (expect more friction — see Risks)
 - [ ] Documents: download from Telegram (under 20 MB) and extract text; reuse logic from your document-RAG project where useful
 - [ ] Plain links (articles etc.): fetch and extract readable text
